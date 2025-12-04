@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tecnologias - WedSat Rastreamento</title>
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/img/favicon.ico">
+</head>
+<body class="bg-gray-50">
+
+<!-- Header / Navbar -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html#inicio" class="flex items-center">
+      <img src="/img/logo.png" alt="WedSat Logo" class="h-20">
+    </a>
+    
+    <!-- Menu Desktop -->
+<nav class="hidden md:flex space-x-8">
+  <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+  <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+  <a href="planos.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Planos</a>
+  <a href="index.html#tecnologias" class="text-blue-900 font-bold border-b-2 border-blue-600">Tecnologias</a>
+  <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+  <a href="downloads.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Downloads</a>
+  <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+</nav>
+
+<!-- Botão Mobile -->
+<div class="flex items-center space-x-4">
+  <a href="https://wedsatrastreamento.wedsat.com.br/" class="hidden md:block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">
+    Rastreie seu veículo
+  </a>
+  <button id="menu-btn" class="md:hidden focus:outline-none">
+    <i data-feather="menu"></i>
+  </button>
+</div>
+</div>
+
+<!-- Menu Mobile -->
+<div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+  <nav class="flex flex-col space-y-4 p-4">
+    <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+    <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+    <a href="planos.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Planos</a>
+    <a href="index.html#tecnologias" class="bg-blue-100 text-blue-900 font-bold px-3 py-2 rounded-lg">Tecnologias</a>
+    <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+    <a href="downloads.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Downloads</a>
+    <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+    <a href="https://wedsatrastreamento.wedsat.com.br/" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition text-center">
+      Rastreie seu veículo
+    </a>
+  </nav>
+</div>
+</header>
+<!-- Navbar End -->
+
+<!-- Hero Section -->
+<section class="bg-blue-600 text-white py-20">
+  <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+    <div class="md:w-1/2 mb-10 md:mb-0">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">Telemetria Inteligente para Gestão de Frotas</h1>
+      <p class="text-xl mb-8 opacity-90">Solução completa com câmeras e análise em tempo real para máxima segurança e eficiência operacional.</p>
+      <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+        <button class="bg-white text-blue-900 font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition duration-300 shadow-lg">
+          Solicitar Demonstração
+        </button>
+        <button class="border-2 border-white text-white font-bold py-3 px-6 rounded-lg hover:bg-white hover:text-blue-900 transition duration-300">
+          <i data-feather="play" class="inline mr-2"></i> Vídeo Explicativo
+        </button>
+      </div>
+    </div>
+    <div class="md:w-1/2 flex justify-center">
+      <div class="relative w-full max-w-lg">
+        <div class="absolute -top-6 -left-6 w-32 h-32 bg-blue-400 rounded-full opacity-20"></div>
+        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-blue-400 rounded-full opacity-20"></div>
+        <img src="/img/dms-cam.png" alt="Sistema de Telemetria" class="relative rounded-xl shadow-2xl border-4 border-white">
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">Tecnologia que Transforma sua Frota</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="eye" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Monitoramento em Tempo Real</h3>
+                    <p class="text-gray-600">Acompanhamento ao vivo da operação dos veículos e comportamento dos motoristas com áudio e vídeo de alta qualidade.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="cpu" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Detecção Inteligente</h3>
+                    <p class="text-gray-600">IA avançada para identificação de fadiga, distração e uso de celular com sensores que monitoram todo o percurso.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="cloud" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Armazenamento em Nuvem</h3>
+                    <p class="text-gray-600">Backup seguro de todas as gravações com fácil acesso e relatórios detalhados para análise pós-evento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">
+      Dados Precisos e Detalhados
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8 mb-16">
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="aspect-w-16 aspect-h-9 mb-4 rounded-lg overflow-hidden shadow">
+          <img
+            src="/img/dados-operacionais.png"
+            alt="Dados Operacionais"
+            class="object-cover w-full h-full"
+          />
+        </div>
+        <h3 class="text-xl font-bold mb-2 text-blue-900">Dados Operacionais</h3>
+        <p class="text-gray-600">
+          Consumo de combustível, velocidade, rota e outros parâmetros essenciais para gestão eficiente da frota.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="aspect-w-16 aspect-h-9 mb-4 rounded-lg overflow-hidden shadow">
+          <img
+            src="/img/relatorios-analises.png"
+            alt="Relatórios e Análises"
+            class="object-cover w-full h-full"
+          />
+        </div>
+        <h3 class="text-xl font-bold mb-2 text-blue-900">Relatórios e Análises</h3>
+        <p class="text-gray-600">
+          Relatórios detalhados e análises preditivas para tomada de decisão estratégica com base em dados reais.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white p-6 rounded-xl shadow-md max-w-4xl mx-auto">
+      <div class="aspect-w-16 aspect-h-9 mb-4 rounded-lg overflow-hidden shadow">
+        <img
+          src="/img/plafatoma.png"
+          alt="Plataforma Integrada"
+          class="object-cover w-full h-full"
+        />
+      </div>
+      <h3 class="text-xl font-bold mb-2 text-blue-900">Plataforma Integrada</h3>
+      <p class="text-gray-600">
+        Sistema completo de monitoramento e gerenciamento da frota com diversos recursos para otimizar a gestão operacional.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">Perguntas Frequentes</h2>
+            
+            <div class="space-y-6">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-semibold text-blue-900">Como funciona a Telemetria para Gestão de Frotas?</h3>
+                        <i data-feather="chevron-down" class="text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Nossa solução combina câmeras inteligentes e sensores para monitorar o comportamento do motorista e a operação do veículo em tempo real. O sistema utiliza inteligência artificial para detectar situações de risco, como fadiga, distração ou uso do celular, proporcionando alertas imediatos para prevenção de acidentes.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-semibold text-blue-900">Quais são os benefícios principais?</h3>
+                        <i data-feather="chevron-down" class="text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600 mb-3">Os principais benefícios da nossa solução incluem:</p>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Redução de até 35% nos acidentes</li>
+                            <li>Economia de combustível através da otimização de rotas</li>
+                            <li>Proteção contra fraudes e uso indevido dos veículos</li>
+                            <li>Monitoramento 24/7 com alertas em tempo real</li>
+                            <li>Evidências documentadas em caso de sinistros</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-semibold text-blue-900">O sistema funciona offline?</h3>
+                        <i data-feather="chevron-down" class="text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Sim, nosso sistema possui armazenamento local robusto que mantém todos os dados coletados mesmo sem conexão com a internet. Quando a conexão é restabelecida, os dados são sincronizados automaticamente com nossa plataforma em nuvem, garantindo que nenhuma informação seja perdida.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-semibold text-blue-900">Como é feita a instalação?</h3>
+                        <i data-feather="chevron-down" class="text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">A instalação é realizada por nossa equipe de técnicos especializados, que posicionam estrategicamente as câmeras e sensores no veículo para máxima eficácia. Todo o sistema é configurado conforme as necessidades específicas da sua operação, com treinamento incluído para sua equipe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Pronto para Transformar sua Gestão de Frota?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">Nossa equipe está pronta para mostrar como nossa solução pode otimizar sua operação e reduzir custos.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-3 sm:space-y-0 sm:space-x-4">
+                <button class="bg-white text-blue-900 font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition duration-300 shadow-lg">
+                    Fale com um Especialista
+                </button>
+                <button class="border-2 border-white text-white font-bold py-3 px-8 rounded-lg hover:bg-white hover:text-blue-900 transition duration-300">
+                    <i data-feather="phone" class="inline mr-2"></i> (61) 98146-9990
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#inicio" class="flex items-center mb-6">
+                        <img src="https://wedsat.com.br/img/logo-2.png" alt="WedSat Logo" class="h-10">
+                        <span class="ml-2 font-bold text-xl">WedSat Rastreamento</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Soluções em rastreamento veicular e segurança para você e sua frota. Tecnologia de ponta com atendimento personalizado.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.instagram.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://wa.me/5561981469990" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Links Úteis</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="text-gray-400 hover:text-white transition">Sobre</a></li>
+                        <li><a href="planos.html" class="text-gray-400 hover:text-white transition">Planos</a></li>
+                        <li><a href="tecnologias.html" class="text-gray-400 hover:text-white transition">Tecnologias</a></li>
+                        <li><a href="#servicos" class="text-gray-400 hover:text-white transition">Serviços</a></li>
+                        <li><a href="downloads.html" class="text-gray-400 hover:text-white transition">Downloads</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Rastreamento</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://wedsatrastreamento.wedsat.com.br/" class="text-gray-400 hover:text-white transition">Acesso à plataforma</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=br.com.wedsatrastreamento&pcampaignid=web_share" class="text-gray-400 hover:text-white transition">App Android</a></li>
+                        <li><a href="https://apps.apple.com/br/app/wedsat-rastreamento/id6746731587" class="text-gray-400 hover:text-white transition">App iOS</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Fale Conosco</h4>
+                    <address class="not-italic text-gray-400">
+                        QELC QD. FP Aschaga Conj. C Chác. 3 Lote 02<br>
+                        Guará, Brasília - DF, 71225-000<br><br>
+                        <a href="mailto:contato@wedsat.com.br" class="hover:text-white transition">contato@wedsat.com.br</a><br>
+                        <a href="tel:+5561981469990" class="hover:text-white transition">(61) 98146-9990</a>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 WedSat. Todos os direitos reservados.</p>
+                <p class="text-gray-400">Desenvolvido por <a href="#inicio" class="text-white hover:underline">WedSat</a></p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        feather.replace();
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("mobile-menu");
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    });
+</script>
+
+<!-- Script FAQ -->
+<script>
+  document.querySelectorAll('.faq-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon');
+
+      content.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    });
+  });
+
+  // Recarregar ícones Feather (caso já tenha feather.replace() no projeto, pode remover daqui)
+  feather.replace();
+</script>
+</body>
+</html>

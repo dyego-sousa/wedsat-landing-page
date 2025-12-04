@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads - WedSat Rastreamento</title>
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/img/favicon.ico">
+</head>
+<body class="bg-gray-50">
+
+<!-- Header / Navbar -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html#inicio" class="flex items-center">
+      <img src="/img/logo.png" alt="WedSat Logo" class="h-20">
+    </a>
+    
+    <!-- Menu Desktop -->
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+      <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+      <a href="planos.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Planos</a>
+      <a href="tecnologias.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Tecnologias</a>
+      <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+      <a href="downloads.html" class="text-blue-900 font-bold border-b-2 border-blue-600">Downloads</a>
+      <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+    </nav>
+    
+    <!-- Botão Mobile -->
+    <div class="flex items-center space-x-4">
+      <a href="https://wedsatrastreamento.wedsat.com.br/" class="hidden md:block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">
+        Rastreie seu veículo
+      </a>
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu Mobile -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+    <nav class="flex flex-col space-y-4 p-4">
+      <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+      <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+      <a href="planos.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Planos</a>
+      <a href="tecnologias.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Tecnologias</a>
+      <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+      <a href="downloads.html" class="text-blue-900 font-bold">Downloads</a>
+      <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+      <a href="https://wedsatrastreamento.wedsat.com.br/" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition text-center">
+        Rastreie seu veículo
+      </a>
+    </nav>
+  </div>
+</header>
+<!-- Navbar End -->
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 md:py-20">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Baixe o aplicativo WedSat</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Tenha o controle total da sua frota na palma da sua mão. Nosso aplicativo está disponível para Android e iOS.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <!-- Android Card -->
+            <div class="app-card bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="p-8 text-center">
+                    <div class="flex justify-center mb-6">
+                        <i data-feather="smartphone" class="w-16 h-16 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Android</h3>
+                    <p class="text-gray-600 mb-6">
+                        Disponível na Google Play Store para todos os dispositivos Android.
+                    </p>
+                    <a href="https://play.google.com/store/apps/details?id=br.com.wedsatrastreamento" 
+                       class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-600 hover:bg-green-700 transition duration-150">
+                        <i data-feather="download" class="mr-2"></i>
+                        Baixar na Play Store
+                    </a>
+                </div>
+            </div>
+
+            <!-- iOS Card -->
+            <div class="app-card bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="p-8 text-center">
+                    <div class="flex justify-center mb-6">
+                        <i data-feather="tablet" class="w-16 h-16 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">iOS</h3>
+                    <p class="text-gray-600 mb-6">
+                        Disponível na App Store para iPhone e iPad.
+                    </p>
+                    <a href="https://apps.apple.com/br/app/wedsat-rastreamento/id6746731587" 
+                       class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 transition duration-150">
+                        <i data-feather="download" class="mr-2"></i>
+                        Baixar na App Store
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="max-w-4xl mx-auto mt-20">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Recursos do Aplicativo</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-full p-4 inline-block mb-4">
+                        <i data-feather="map" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Monitoramento em Tempo Real</h3>
+                    <p class="text-gray-600">Acompanhe sua frota em tempo real com atualizações precisas.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-full p-4 inline-block mb-4">
+                        <i data-feather="bell" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Alertas Inteligentes</h3>
+                    <p class="text-gray-600">Receba notificações sobre eventos importantes da sua frota.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-full p-4 inline-block mb-4">
+                        <i data-feather="bar-chart-2" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Relatórios Detalhados</h3>
+                    <p class="text-gray-600">Acesse relatórios completos para análise de desempenho.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#inicio" class="flex items-center mb-6">
+                        <img src="https://wedsat.com.br/img/logo-2.png" alt="WedSat Logo" class="h-10">
+                        <span class="ml-2 font-bold text-xl">WedSat Rastreamento</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Soluções em rastreamento veicular e segurança para você e sua frota. Tecnologia de ponta com atendimento personalizado.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.instagram.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://wa.me/5561981469990" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Links Úteis</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="text-gray-400 hover:text-white transition">Sobre</a></li>
+                        <li><a href="planos.html" class="text-gray-400 hover:text-white transition">Planos</a></li>
+                        <li><a href="tecnologias.html" class="text-gray-400 hover:text-white transition">Tecnologias</a></li>
+                        <li><a href="#servicos" class="text-gray-400 hover:text-white transition">Serviços</a></li>
+                        <li><a href="downloads.html" class="text-gray-400 hover:text-white transition">Downloads</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Rastreamento</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://wedsatrastreamento.wedsat.com.br/" class="text-gray-400 hover:text-white transition">Acesso à plataforma</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=br.com.wedsatrastreamento&pcampaignid=web_share" class="text-gray-400 hover:text-white transition">App Android</a></li>
+                        <li><a href="https://apps.apple.com/br/app/wedsat-rastreamento/id6746731587" class="text-gray-400 hover:text-white transition">App iOS</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Fale Conosco</h4>
+                    <address class="not-italic text-gray-400">
+                        QELC QD. FP Aschaga Conj. C Chác. 3 Lote 02<br>
+                        Guará, Brasília - DF, 71225-000<br><br>
+                        <a href="mailto:contato@wedsat.com.br" class="hover:text-white transition">contato@wedsat.com.br</a><br>
+                        <a href="tel:+5561981469990" class="hover:text-white transition">(61) 98146-9990</a>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 WedSat. Todos os direitos reservados.</p>
+                <p class="text-gray-400">Desenvolvido por <a href="#inicio" class="text-white hover:underline">WedSat</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+    
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://encurtador.com.br/qD3jM" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>   
+    
+    <!-- Script para abrir/fechar menu -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        feather.replace();
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("mobile-menu");
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    });
+</script>
+</body>
+</html>

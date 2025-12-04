@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos - WedSat Rastreamento</title>
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/img/favicon.ico">
+</head>
+<body class="bg-gray-50">
+
+<!-- Header / Navbar -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html#inicio" class="flex items-center">
+      <img src="/img/logo.png" alt="WedSat Logo" class="h-20">
+    </a>
+    
+    <!-- Menu Desktop -->
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+      <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+      <a href="planos.html" class="text-blue-900 font-bold border-b-2 border-blue-600">Planos</a>
+      <a href="tecnologias.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Tecnologias</a>
+      <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+      <a href="downloads.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Downloads</a>
+      <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+    </nav>
+    
+    <!-- Botão Mobile -->
+    <div class="flex items-center space-x-4">
+      <a href="https://wedsatrastreamento.wedsat.com.br/" class="hidden md:block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">
+        Rastreie seu veículo
+      </a>
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu Mobile -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+    <nav class="flex flex-col space-y-4 p-4">
+      <a href="index.html#inicio" class="text-blue-900 font-medium hover:text-blue-600 transition">Início</a>
+      <a href="index.html#sobre" class="text-blue-900 font-medium hover:text-blue-600 transition">Sobre</a>
+      <a href="planos.html" class="text-blue-900 font-bold">Planos</a>
+      <a href="tecnologias.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Tecnologias</a>
+      <a href="index.html#servicos" class="text-blue-900 font-medium hover:text-blue-600 transition">Serviços</a>
+      <a href="downloads.html" class="text-blue-900 font-medium hover:text-blue-600 transition">Downloads</a>
+      <a href="index.html#contato" class="text-blue-900 font-medium hover:text-blue-600 transition">Contato</a>
+      <a href="https://wedsatrastreamento.wedsat.com.br/" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition text-center">
+        Rastreie seu veículo
+      </a>
+    </nav>
+  </div>
+</header>
+<!-- Navbar End -->
+
+<!-- Planos Start -->
+<section>
+  <div class="container mx-auto px-4 py-20">
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Plano Básico -->
+      <div class="bg-white rounded-2xl p-6 shadow-md text-center">
+        <h3 class="text-xl font-bold mb-4"><i class="fas fa-car text-blue-600"></i> Plano Básico</h3>
+        <ul class="text-left mb-4 space-y-2">
+          <li>✔️ Trajeto detalhado (até 365 dias)</li>
+          <li>✔️ Alertas (ignição e cerca)</li>
+          <li>✔️ Acesso ao app e plataforma web</li>
+          <li>✔️ Desconto de 5% em solicitação de guincho</li>
+          <li>✔️ Desconto de 3% em baterias Moura</li>
+        </ul>
+        <p class="font-bold">Adesão por veículo:</p>
+        <p>1 a 15 veículos → R$ 249,90</p>
+        <p>15 a 30 veículos → R$ 199,90</p>
+        <p>+30 veículos → R$ 149,90</p>
+        <p class="font-bold mt-2">Mensalidade: R$ 49,90 fixo</p>
+        <a href="https://encurtador.com.br/qD3jM" class="mt-4 inline-block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Entrar em contato</a>
+      </div>
+
+      <!-- Plano Plus -->
+      <div class="bg-white rounded-2xl p-6 shadow-md text-center border-4 border-blue-600 relative">
+        <span class="absolute top-0 right-0 bg-blue-600 text-white text-sm font-bold px-3 py-1 rounded-bl-lg">Mais Popular</span>
+        <h3 class="text-xl font-bold mb-4"><i class="fas fa-star text-blue-600"></i> Plano Plus</h3>
+        <ul class="text-left mb-4 space-y-2">
+          <li>✔️ Trajeto detalhado (até 365 dias)</li>
+          <li>✔️ Alertas (ignição e cerca)</li>
+          <li>✔️ Acesso ao app e plataforma web</li>
+          <li>✔️ Desconto de 10% em solicitação de guincho</li>
+          <li>✔️ Desconto de 5% em baterias Moura</li>
+          <li>✔️ Controle de manutenção</li>
+          <li>✔️ Controle de abastecimento</li>
+          <li>✔️ Controle de trajetos</li>
+          <li>✔️ Controle de velocidade</li>
+          <li>✔️ Relatório de modo de condução do motorista</li>
+          <li>✔️ Manutenção e garantia vitalícia do equipamento</li>
+        </ul>
+        <p class="font-bold">Adesão por veículo:</p>
+        <p>1 a 15 veículos → R$ 199,90</p>
+        <p>15 a 30 veículos → R$ 159,90</p>
+        <p>+30 veículos → R$ 119,90</p>
+        <p class="font-bold mt-2">Mensalidade:</p>
+        <p>1 a 15 veículos → R$ 79,90</p>
+        <p>15 a 30 veículos → R$ 69,90</p>
+        <p>+30 veículos → R$ 59,90</p>
+        <a href="https://encurtador.com.br/qD3jM" class="mt-4 inline-block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Entrar em contato</a>
+      </div>
+
+      <!-- Plano Premium -->
+      <div class="bg-white rounded-2xl p-6 shadow-md text-center border-4 border-yellow-400">
+        <h3 class="text-xl font-bold mb-4"><i class="fas fa-crown text-yellow-500"></i> Plano Premium</h3>
+        <ul class="text-left mb-4 space-y-2">
+          <li>✔️ Trajeto detalhado (até 365 dias)</li>
+          <li>✔️ Alertas (ignição e cerca)</li>
+          <li>✔️ Acesso ao app e plataforma web</li>
+          <li>✔️ Desconto de 10% em solicitação de guincho</li>
+          <li>✔️ Desconto de 7% em baterias Moura</li>
+          <li>✔️ Controle de manutenção</li>
+          <li>✔️ Controle de abastecimento</li>
+          <li>✔️ Controle de trajetos</li>
+          <li>✔️ Controle de velocidade</li>
+          <li>✔️ Relatório de modo de condução do motorista</li>
+          <li>✔️ Guincho 150 km DF e Entorno (2 solicitações no ano)</li>
+          <li>✔️ Suporte em horário comercial</li>
+          <li>✔️ Equipe de Pronta Resposta em caso de roubo</li>
+          <li>✔️ Manutenção e garantia vitalícia do equipamento</li>
+        </ul>
+        <p class="font-bold">Adesão por veículo:</p>
+        <p>1 a 15 veículos → R$ 149,90</p>
+        <p>15 a 30 veículos → R$ 119,90</p>
+        <p>+30 veículos → R$ 99,90</p>
+        <p class="font-bold mt-2">Mensalidade:</p>
+        <p>1 a 15 veículos → R$ 99,90</p>
+        <p>15 a 30 veículos → R$ 89,90</p>
+        <p>+30 veículos → R$ 79,90</p>
+        <a href="https://encurtador.com.br/qD3jM" class="mt-4 inline-block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">Entrar em contato</a>
+      </div>
+
+      
+
+    </div>
+  </div>
+</section>
+<!-- Planos End -->
+
+<!-- Bloco Planos Personalizados -->
+<div class="mt-16 flex justify-center" data-aos="fade-up">
+  <div class="bg-white rounded-xl shadow-md overflow-hidden max-w-4xl w-full">
+    <div class="p-8 text-center">
+      <h3 class="text-xl font-bold text-gray-900 mb-4">Planos Personalizados</h3>
+      <p class="text-gray-600 mb-6">
+        Precisa de uma solução sob medida para sua frota? Nossos especialistas podem criar um plano personalizado que atenda perfeitamente às suas necessidades.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="index.html#contato" class="px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition duration-300 text-center">
+          Fale com um especialista
+        </a>
+        <a href="tel:+5561981469990" class="px-6 py-3 border border-gray-300 text-gray-700 font-medium rounded-lg hover:bg-gray-50 transition duration-300 text-center flex items-center justify-center">
+          <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+          (61) 98146-9990
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ Section -->
+<section class="py-16 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Perguntas Frequentes</h2>
+      <p class="text-lg text-gray-600">Tire suas dúvidas sobre nossos planos e serviços</p>
+    </div>
+
+    <div class="space-y-4">
+      <!-- Item -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <button class="faq-toggle w-full flex justify-between items-center p-4 text-left focus:outline-none">
+          <span class="font-medium text-gray-900">Como funciona a instalação do rastreador?</span>
+          <i data-feather="chevron-down" class="faq-icon text-gray-500 w-5 h-5 transform transition-transform duration-200"></i>
+        </button>
+        <div class="faq-content px-4 pb-4 hidden">
+          <p class="text-gray-600">Nossa equipe especializada realiza a instalação do rastreador em seu veículo de forma rápida e discreta, sem danificar o veículo. O processo leva em média 1 hora e pode ser agendado no local de sua preferência.</p>
+        </div>
+      </div>
+
+      <!-- Repita para os demais itens -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+        <button class="faq-toggle w-full flex justify-between items-center p-4 text-left focus:outline-none">
+          <span class="font-medium text-gray-900">Posso trocar de plano depois?</span>
+          <i data-feather="chevron-down" class="faq-icon text-gray-500 w-5 h-5 transform transition-transform duration-200"></i>
+        </button>
+        <div class="faq-content px-4 pb-4 hidden">
+          <p class="text-gray-600">Sim, você pode mudar para um plano superior a qualquer momento sem custos adicionais. Para downgrade de planos, solicitamos um aviso prévio de 30 dias.</p>
+        </div>
+      </div>
+
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+        <button class="faq-toggle w-full flex justify-between items-center p-4 text-left focus:outline-none">
+          <span class="font-medium text-gray-900">Quais veículos podem ser rastreados?</span>
+          <i data-feather="chevron-down" class="faq-icon text-gray-500 w-5 h-5 transform transition-transform duration-200"></i>
+        </button>
+        <div class="faq-content px-4 pb-4 hidden">
+          <p class="text-gray-600">Nossos rastreadores são compatíveis com carros, motos, caminhões, ônibus e outros tipos de veículos. Entre em contato para verificar a compatibilidade com veículos específicos.</p>
+        </div>
+      </div>
+
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+        <button class="faq-toggle w-full flex justify-between items-center p-4 text-left focus:outline-none">
+          <span class="font-medium text-gray-900">Como é feito o pagamento?</span>
+          <i data-feather="chevron-down" class="faq-icon text-gray-500 w-5 h-5 transform transition-transform duration-200"></i>
+        </button>
+        <div class="faq-content px-4 pb-4 hidden">
+          <p class="text-gray-600">Aceitamos cartões de crédito (todas as bandeiras), boleto bancário e PIX. O pagamento é mensal e recorrente, podendo ser cancelado a qualquer momento.</p>
+        </div>
+      </div>
+
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="500">
+        <button class="faq-toggle w-full flex justify-between items-center p-4 text-left focus:outline-none">
+          <span class="font-medium text-gray-900">O que acontece em caso de roubo?</span>
+          <i data-feather="chevron-down" class="faq-icon text-gray-500 w-5 h-5 transform transition-transform duration-200"></i>
+        </button>
+        <div class="faq-content px-4 pb-4 hidden">
+          <p class="text-gray-600">Nossa central de monitoramento é acionada imediatamente ao detectar qualquer irregularidade. Trabalhamos em conjunto com as autoridades para localizar e recuperar seu veículo o mais rápido possível.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 text-center" data-aos="fade-up">
+      <p class="text-gray-600 mb-4">Ainda tem dúvidas? Estamos aqui para ajudar.</p>
+      <a href="index.html#contato" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700">
+        Fale conosco
+      </a>
+    </div>
+  </div>
+</section>
+    
+<!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#inicio" class="flex items-center mb-6">
+                        <img src="https://wedsat.com.br/img/logo-2.png" alt="WedSat Logo" class="h-10">
+                        <span class="ml-2 font-bold text-xl">WedSat Rastreamento</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Soluções em rastreamento veicular e segurança para você e sua frota. Tecnologia de ponta com atendimento personalizado.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.instagram.com/wedsatoficial" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://wa.me/5561981469990" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Links Úteis</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="text-gray-400 hover:text-white transition">Sobre</a></li>
+                        <li><a href="planos.html" class="text-gray-400 hover:text-white transition">Planos</a></li>
+                        <li><a href="tecnologias.html" class="text-gray-400 hover:text-white transition">Tecnologias</a></li>
+                        <li><a href="#servicos" class="text-gray-400 hover:text-white transition">Serviços</a></li>
+                        <li><a href="downloads.html" class="text-gray-400 hover:text-white transition">Downloads</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Rastreamento</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://wedsatrastreamento.wedsat.com.br/" class="text-gray-400 hover:text-white transition">Acesso à plataforma</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=br.com.wedsatrastreamento&pcampaignid=web_share" class="text-gray-400 hover:text-white transition">App Android</a></li>
+                        <li><a href="https://apps.apple.com/br/app/wedsat-rastreamento/id6746731587" class="text-gray-400 hover:text-white transition">App iOS</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Fale Conosco</h4>
+                    <address class="not-italic text-gray-400">
+                        QELC QD. FP Aschaga Conj. C Chác. 3 Lote 02<br>
+                        Guará, Brasília - DF, 71225-000<br><br>
+                        <a href="mailto:contato@wedsat.com.br" class="hover:text-white transition">contato@wedsat.com.br</a><br>
+                        <a href="tel:+5561981469990" class="hover:text-white transition">(61) 98146-9990</a>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 WedSat. Todos os direitos reservados.</p>
+                <p class="text-gray-400">Desenvolvido por <a href="#inicio" class="text-white hover:underline">WedSat</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+    
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://encurtador.com.br/qD3jM" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>   
+    
+    <!-- Script para abrir/fechar menu -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        feather.replace();
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("mobile-menu");
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    });
+</script>
+
+<!-- Script FAQ -->
+<script>
+  document.querySelectorAll('.faq-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon');
+
+      content.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    });
+  });
+
+  // Recarregar ícones Feather (caso já tenha feather.replace() no projeto, pode remover daqui)
+  feather.replace();
+</script>
+
+</body>
+</html>
